@@ -3,8 +3,8 @@ Welcome to the Recogito Tutorial
 Index
 
 CREATING AN ACCOUNT
-*Signing up
-*Account settings
+* Signing up
+* Account settings
 
 UPLOADING FILES
 Uploading modes
