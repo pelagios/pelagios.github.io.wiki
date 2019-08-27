@@ -1,6 +1,7 @@
 Welcome to the Recogito Tutorial
 
 Index
+
 CREATING AN ACCOUNT
 * Signing up
 * Account settings
