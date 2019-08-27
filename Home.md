@@ -17,7 +17,7 @@ CUSTOMISATION
 
 ANNOTATING TEXT
 * Manually
- * Creating Place annotations
+  * Creating Place annotations
 ** Creating Other annotations
 ** Adding Comments and Tags
 ** Re-applying annotations (bulk mode)
