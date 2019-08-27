@@ -30,32 +30,31 @@ ANNOTATING TEXT
   * Annotating Tabular Data
 
 ANNOTATING IMAGES
-Tools and Options (Manually only)
+* Tools and Options (Manually only)
 
 OTHER DOCUMENT SETTINGS
-Metadata
-Annotation Preferences
-Sharing and Permissions (I may link to a separate, more visible section for sharing, it may be a bit hidden here)
+* Metadata
+* Annotation Preferences
+* Sharing and Permissions
 
-Edit History
-Back-up
-Delete
+* Edit History
+* Back-up
+* Delete
 
-
-VISUALISING ANNOTATIONS (or VISUALISATIONS?)
-Document View
-Text Documents
-Image Documents
-Map View
-Browsing the map
-Base Maps
-Other Visualisation Options
-By Part
-By Status
-By Tag
-By Contributor
+VISUALISING ANNOTATIONS
+* Document View
+  * Text Documents
+  * Image Documents
+* Map View
+  * Browsing the map
+  * Base Maps
+* Other Visualisation Options
+  * By Part
+  * By Status
+  * By Tag
+  * By Contributor
 
 DOWNLOAD OPTIONS
-Download Formats available for text
-Download Formats available for images
+* Download Formats available for text
+* Download Formats available for images
 
