@@ -1,19 +1,18 @@
 Welcome to the Recogito Tutorial
 
 Index
-
 CREATING AN ACCOUNT
 * Signing up
 * Account settings
 
 UPLOADING FILES
-Uploading modes
-Uploading text
-Uploading Images
+* Uploading modes
+* Uploading text
+* Uploading Images
 
 CUSTOMISATION
-Customising the interface
-Document options
+* Customising the interface
+* Document options
 
 ANNOTATING TEXT
 Manually
