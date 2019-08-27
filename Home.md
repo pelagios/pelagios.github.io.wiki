@@ -4,7 +4,7 @@ Index
 
 CREATING AN ACCOUNT
 * [Signing up](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Signing-Up)
-* Account settings
+* [Account settings](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Account-Settings)
 
 UPLOADING FILES
 * Uploading modes
