@@ -3,7 +3,7 @@ Welcome to the Recogito Tutorial
 Index
 
 CREATING AN ACCOUNT
-* Signing up
+* [Signing up](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Signing-Up)
 * Account settings
 
 UPLOADING FILES
