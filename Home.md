@@ -16,13 +16,13 @@ CUSTOMISATION
 * Document options
 
 ANNOTATING TEXT
-Manually
-Creating Place annotations
-Creating Other annotations
-Adding Comments and Tags
-Re-applying annotations (bulk mode)
-Standard
-Advanced
+* Manually
+** Creating Place annotations
+** Creating Other annotations
+** Adding Comments and Tags
+** Re-applying annotations (bulk mode)
+*** Standard
+*** Advanced
 Annotating Relations
 
 Automatically and Semi-automatically
