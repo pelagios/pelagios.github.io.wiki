@@ -18,16 +18,16 @@ CUSTOMISATION
 ANNOTATING TEXT
 * Manually
   * Creating Place annotations
-** Creating Other annotations
-** Adding Comments and Tags
-** Re-applying annotations (bulk mode)
-*** Standard
-*** Advanced
-Annotating Relations
+  * Creating Other annotations
+  * Adding Comments and Tags
+  * Re-applying annotations (bulk mode)
+    * Standard
+    * Advanced
+  * Annotating Relations
 
-Automatically and Semi-automatically
-The Named Entity Recognition (NER) algorithms
-Annotating Tabular Data
+* Automatically and Semi-automatically
+  * The Named Entity Recognition (NER) algorithms
+  * Annotating Tabular Data
 
 ANNOTATING IMAGES
 Tools and Options (Manually only)
