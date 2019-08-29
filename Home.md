@@ -13,7 +13,7 @@ UPLOADING FILES
 
 CUSTOMISATION
 * [Customising the interface](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Customising-the-Interface)
-* Document options
+* [Document options](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Document-Options)
 
 ANNOTATING TEXT
 * Manually
