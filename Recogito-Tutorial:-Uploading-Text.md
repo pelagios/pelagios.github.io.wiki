@@ -4,4 +4,5 @@ The text formats that can be uploaded and annotated in Recogito are:
 * Tabular data: You can also upload and annotate tabular data in Recogito, so long as they:
   * are in comma separated values (CSV) format;
   * have a dedicated column for place-names.
- You can read more about annotating spreadsheets in the [[ANNOTATING TABULAR DATA]] section.
+
+You can read more about annotating spreadsheets in the [[ANNOTATING TABULAR DATA]] section.
