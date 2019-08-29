@@ -8,7 +8,7 @@ CREATING AN ACCOUNT
 
 UPLOADING FILES
 * [Uploading modes](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Uploading-modes)
-* Uploading text
+* [Uploading text](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Uploading-Text)
 * Uploading Images
 
 CUSTOMISATION
