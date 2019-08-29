@@ -36,7 +36,6 @@ OTHER DOCUMENT SETTINGS
 * Metadata
 * Annotation Preferences
 * Sharing and Permissions
-
 * Edit History
 * Back-up
 * Delete
