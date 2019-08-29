@@ -7,7 +7,7 @@ CREATING AN ACCOUNT
 * [Account settings](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Account-Settings)
 
 UPLOADING FILES
-* Uploading modes
+* [Uploading modes](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Uploading-modes)
 * Uploading text
 * Uploading Images
 
