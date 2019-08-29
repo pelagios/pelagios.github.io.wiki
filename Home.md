@@ -12,7 +12,7 @@ UPLOADING FILES
 * [Uploading Images](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Uploading-Images)
 
 CUSTOMISATION
-* Customising the interface
+* [Customising the interface](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Customising-the-Interface)
 * Document options
 
 ANNOTATING TEXT
