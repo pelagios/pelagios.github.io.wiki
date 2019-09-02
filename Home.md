@@ -35,7 +35,7 @@ ANNOTATING IMAGES
 OTHER DOCUMENT SETTINGS
 * [Metadata](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Metadata)
 * [Annotation Preferences](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Annotation-Preferences)
-* Sharing and Permissions
+* [Sharing and Permissions](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Sharing-and-Permissions)
 * Edit History
 * Back-up
 * Delete
