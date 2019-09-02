@@ -4,4 +4,4 @@ After you upload the table of data, select “Automatic matching” and then “
 * Coordinates: If your spreadsheet also stores coordinates data (latitude and longitude) in separate columns, you can tell Recogito where to find them. This will improve the disambiguation of places.
 * Use Gazetteer: you may want to constrain the gazetteers to those that are historically or geographically relevant to the specific document you are annotating. See [[Annotation Options]].
 
-Recogito will then use one of its [[NER algorithms]] to match the place-names, but you will be able to check and modify each of them manually.
+Recogito will then use one of its [NER algorithms](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-NER-algorithms) to match the place-names, but you will be able to check and modify each of them manually.
