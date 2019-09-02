@@ -23,7 +23,7 @@ ANNOTATING TEXT
   * [Re-applying annotations (bulk mode)](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Re-applying-annotations-in-a-text-(Bulk-mode))
     * [Standard](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Standard-Bulk-Mode)
     * [Advanced](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Advanced-Bulk-Mode)
-  * Annotating Relations
+  * [Annotating Relations](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Annotating-Relations)
 
 * Automatically and Semi-automatically
   * The Named Entity Recognition (NER) algorithms
