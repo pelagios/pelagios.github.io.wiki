@@ -27,7 +27,7 @@ ANNOTATING TEXT
 
 * Automatically and Semi-automatically
   * [The Named Entity Recognition (NER) algorithms](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-NER-algorithms)
-  * Annotating Tabular Data
+  * [Annotating Tabular Data](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Annotating-Tabular-Data)
 
 ANNOTATING IMAGES
 * Tools and Options (Manually only)
