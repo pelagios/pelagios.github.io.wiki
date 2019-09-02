@@ -6,12 +6,14 @@ Recogito enables both simultaneous and asynchronous collaboration, allowing mult
 * Anyone with the link: by selecting this option, you will create a shareable direct link to the document and its annotations. Only people with the link will be able to see and access the document, and you can choose the level of privileges to enable by using the Access Options] menu (see below). You can change your Access Options at any time. 
 
 **Access Options**
+
 You can control access to your shared document in Recogito by selecting the more appropriate option. You can enable other users to:
 * View the document: people can see both your document, its annotations, and the map visualisations but cannot interact with it. They won’t need a Recogito account to do so.
 * See map and downloads but not the document: people can see the annotations that Recogito users have created, and their visualisations, but not access the original document. They won’t need a Recogito account to do so.
 * Annotate the document: Recogito users can contribute to the annotation of the document.
 
 **Collaborators**
+
 If you want to share your document with only a small number of Recogito users, you can also give them direct access by typing their Recogito username in the “Collaborators” field. Once you have entered their full Recogito username, you can use the menu to assign them three types of access privileges: 
 * Read: to only view the document.
 * Write: to add new annotations and comments in the document.
