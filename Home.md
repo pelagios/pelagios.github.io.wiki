@@ -21,8 +21,8 @@ ANNOTATING TEXT
   * [Creating Other annotations](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Creating-Other-Annotations)
   * [Adding Comments and Tags](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Adding-Comments-and-Tags)
   * [Re-applying annotations (bulk mode)](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Re-applying-annotations-in-a-text-(Bulk-mode))
-    * Standard
-    * Advanced
+    * [Standard](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Standard-Bulk-Mode)
+    * [Advanced](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Advanced-Bulk-Mode)
   * Annotating Relations
 
 * Automatically and Semi-automatically
