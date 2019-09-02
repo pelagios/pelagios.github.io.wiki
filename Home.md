@@ -20,7 +20,7 @@ ANNOTATING TEXT
   * [Creating Place annotations](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Creating-Place-Annotations)
   * [Creating Other annotations](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Creating-Other-Annotations)
   * [Adding Comments and Tags](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Adding-Comments-and-Tags)
-  * Re-applying annotations (bulk mode)
+  * [Re-applying annotations (bulk mode)](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Re-applying-annotations-in-a-text-(Bulk-mode))
     * Standard
     * Advanced
   * Annotating Relations
