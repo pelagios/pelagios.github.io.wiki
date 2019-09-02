@@ -1,5 +1,6 @@
 If you want to have more control over how the annotations are re-applied, you can  use the bulk “expert” mode, which has  three options:
-Apply this annotation if:
+
+* Apply this annotation if:
 
   * Require full word match: This is the default in Recogito’s bulk mode. It means that your annotation will be applied only to the occurences of the exact word “Roma”. In machine-readable terms, it means that the string “Roma” has to be preceded and followed by either a white space or punctuation mark. This will tell Recogito not to apply the annotation for “Roma” to words such as “Roman”, “Romans” or “Aromatic”.
   * Allow any string match: If, on the contrary, you want Recogito to be less strict in the re-application of the annotation (e.g.  you are looking for both the place-name and the related adjective), you can choose this other option. You can check your annotations manually and remove those that are incorrect at any time.
