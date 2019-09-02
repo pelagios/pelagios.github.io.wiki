@@ -30,7 +30,7 @@ ANNOTATING TEXT
   * [Annotating Tabular Data](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Annotating-Tabular-Data)
 
 ANNOTATING IMAGES
-* Tools and Options (Manually only)
+* [Tools and Options (Manually only)](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Annotating-Images)
 
 OTHER DOCUMENT SETTINGS
 * Metadata
