@@ -50,6 +50,6 @@ VISUALISING ANNOTATIONS
   * [Map Visualisation Options](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Map-Visualisation-Options)
   
 DOWNLOAD OPTIONS
-* Download Formats available for text
-* Download Formats available for images
+* [Download Formats available for text](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Download-Options-for-Text)
+* [Download Formats available for images](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Download-Options-for-Images)
 
