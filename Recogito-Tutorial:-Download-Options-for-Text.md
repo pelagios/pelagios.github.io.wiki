@@ -24,7 +24,7 @@ Recogito’s annotations can also be downloaded in three different lightweight l
 <li>RDF-TURTLE: is a compact RDF syntax where all the information is expressed via URLs</li>
 <li>RDF-XML: xml-based RDF syntax, based on the web annotation data model.</li></li>
 
-
+<br/>
 <li><ul>PLACES
 <li>GeoJSON: for its own nature, only available for place annotations. The latter will be encoded as FeatureCollection.</li>
 <li>KML: work in progress.</li>
