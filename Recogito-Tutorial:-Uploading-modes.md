@@ -1,4 +1,4 @@
-Recogito enables you to work on three kinds of files: text, images, and tabular data. To upload one or more documents, click on the “New” button.
+<img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial06.PNG" align="right" height="300">Recogito enables you to work on three kinds of files: text, images, and tabular data. To upload one or more documents, click on the “New” button.
 
 **Uploading modes**
 * Uploading a single file: to upload any given file you can either drag it into the “My documents” space, or use the browsing interface to locate the file. The file will appear in your “My documents” list.
