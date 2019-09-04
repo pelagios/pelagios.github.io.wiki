@@ -25,10 +25,10 @@ Recogito’s annotations can also be downloaded in three different lightweight l
 <li>RDF-XML: xml-based RDF syntax, based on the web annotation data model.</li></li>
 
 
-* PLACES
-  * GeoJSON: for its own nature, only available for place annotations. The latter will be encoded as FeatureCollection.
-  * KML: work in progress
-  * RELATIONS: if you have created [[Relations]] annotations, you will be able to download them, and visualise them as network graphs in other applications such as Gephi. The relations will be available as a simple CSV with three columns: one for the starting point of the relations (from_quote), one for the name of the relations (relation) and one for the target of the relation (to_quote). The annotations could be also downloaded as “nodes” and “edges” in two separate spreadsheets. It is important to note that, in Recogito, each annotation is an independent node. If the entity “Rome” is annotated twice in the text, each occurrence of “Rome” will receive a different ID and appear as a single node. To obtain meaningful visualisations, it is necessary to consolidate the data first.
+<li><ul>PLACES
+<li>GeoJSON: for its own nature, only available for place annotations. The latter will be encoded as FeatureCollection.</li>
+<li>KML: work in progress.</li>
+<li>RELATIONS: if you have created [[Relations]] annotations, you will be able to download them, and visualise them as network graphs in other applications such as Gephi. The relations will be available as a simple CSV with three columns: one for the starting point of the relations (from_quote), one for the name of the relations (relation) and one for the target of the relation (to_quote). The annotations could be also downloaded as “nodes” and “edges” in two separate spreadsheets. It is important to note that, in Recogito, each annotation is an independent node. If the entity “Rome” is annotated twice in the text, each occurrence of “Rome” will receive a different ID and appear as a single node. To obtain meaningful visualisations, it is necessary to consolidate the data first.</li></ul></li>
 
 * ANNOTATED DOCUMENT:
   * TEI/XML: You can download annotations performed on text files in valid XML-TEI. The text will be converted in XML and formatted in generic TEI. The basic metadata will be embedded as TEI tags in the <teiHeader>. Place annotations will be exported as <placeName> with the annotation’s unique identifier as “xml:id” attribute and the gazetteer URI as “ref” attribute (when present). The value of certainty is expressed with the “cert” attribute and accepts the two values “high” (for verified annotations) and “low” (for automatic annotations). Person annotations will be encoded as <persName> with the unique Recogito identifier as xml:id. When present, tags will be also included in the TEI export through the “ana” attribute of the corresponding annotations. Overlapping annotations will be discarded as they are not supported by the XML standard.
