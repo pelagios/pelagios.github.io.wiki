@@ -20,9 +20,9 @@ One of the benefits of using Recogito is the opportunity of downloading the anno
 
 Recogito’s annotations can also be downloaded in three different lightweight linked data format that are both human and machine readable:
 
-  * JSON-LD: based on the JSON format and very useful in programming environments</li></ul>
-  * RDF-TURTLE: is a compact RDF syntax where all the information is expressed via URLs
-  * RDF-XML: xml-based RDF syntax, based on the web annotation data model.</li>
+<li>JSON-LD: based on the JSON format and very useful in programming environments</li>
+<li>RDF-TURTLE: is a compact RDF syntax where all the information is expressed via URLs</li>
+<li>RDF-XML: xml-based RDF syntax, based on the web annotation data model.</li>
 
 
 * PLACES
