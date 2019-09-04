@@ -4,6 +4,7 @@ The text formats that can be uploaded and annotated in Recogito are:
 <img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial08.PNG" align="center" width="600" >
 
 
+
 * TEI-XML: The latest version of Recogito now enables the import of documents in TEI-XML, though work still needs to be done to ensure the retention of existing tags. Any text annotated in Recogito, including those in .txt, can also be downloaded as TEI-XML; we will discuss this in the [[DOWNLOAD OPTIONS]] section.
 * Tabular data: You can also upload and annotate tabular data in Recogito, so long as they:
   * are in comma separated values (CSV) format;
