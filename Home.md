@@ -36,9 +36,9 @@ OTHER DOCUMENT SETTINGS
 * [Metadata](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Metadata)
 * [Annotation Preferences](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Annotation-Preferences)
 * [Sharing and Permissions](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Sharing-and-Permissions)
-* Edit History
-* Back-up
-* Delete
+* [Edit History](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Edit-History)
+* [Back-up](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Backup)
+* [Delete](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Delete)
 
 VISUALISING ANNOTATIONS
 * Document View
