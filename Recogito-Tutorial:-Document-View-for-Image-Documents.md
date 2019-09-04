@@ -1,0 +1,1 @@
+Images only have one, default document view.
