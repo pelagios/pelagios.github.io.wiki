@@ -1,4 +1,8 @@
-Recogito offers you a few options to help you manage the documents in the “My Documents” area. Select a given document by clicking on it once; when it’s highlighted, click on the “Options” button that has now appeared. The button presents you with a menu of possible actions:
+Recogito offers you a few options to help you manage the documents in the “My Documents” area. Select a given document by clicking on it once; when it’s highlighted, click on the “Options” button that has now appeared. 
+<p>
+<img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial07A.png" align="center" width="600"></p>
+
+The button presents you with a menu of possible actions:
 
 * Open your document.
 * Open your document in another tab.
