@@ -17,10 +17,10 @@ One of the benefits of using Recogito is the opportunity of downloading the anno
     * COMMENTS: in this field are stored the comments for each annotation. It becomes especially useful when the “comments” field in the annotation interface is used to store external URIs (like wikidata identifiers) or manually entered coordinates.
 
 Recogito’s annotations can also be downloaded in three different lightweight linked data format that are both human and machine readable:
-
   * JSON-LD: based on the JSON format and very useful in programming environments
   * RDF-TURTLE: is a compact RDF syntax where all the information is expressed via URLs
   * RDF-XML: xml-based RDF syntax, based on the web annotation data model.
+
 
 * PLACES
   * GeoJSON: for its own nature, only available for place annotations. The latter will be encoded as FeatureCollection.
