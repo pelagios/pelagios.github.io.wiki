@@ -1,0 +1,1 @@
+With this option you can delete all the current annotations on the document, without deleting the document itself. Please, notice that this operation cannot be undone.
