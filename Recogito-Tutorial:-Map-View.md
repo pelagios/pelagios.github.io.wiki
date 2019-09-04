@@ -1,0 +1,1 @@
+When you select this view from the main document toolbar, you can see your place annotations plotted on a map. All annotations that have been linked to a geo-located entry in one of the Recogito’s gazetteers, will be visible in the map view.
