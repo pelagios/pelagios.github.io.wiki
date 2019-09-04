@@ -1,5 +1,7 @@
-When you log into Recogito, you will see an overview of all the documents you have uploaded in the “My Documents” area, along with their associated metadata. 
-
+When you log into Recogito, you will see an overview of all the documents you have uploaded in the “My Documents” area, along with their associated metadata.
+<p align="center">
+<img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial02.PNG" width="600"> 
+<p/>
 You can customise the interface in three ways:
 (i) The default setting is a list, but you can change to an icon-based view  by clicking on the nine circles symbol. (ii) You can also customise how many of the document metadata fields show up  in the list by clicking on the three dots icon and selecting those you want. (iii) You can change the order of the fields by dragging them around. 
 
