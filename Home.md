@@ -41,9 +41,9 @@ OTHER DOCUMENT SETTINGS
 * [Delete](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Delete)
 
 VISUALISING ANNOTATIONS
-* Document View
-  * Text Documents
-  * Image Documents
+* [Document View](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Document-View)
+  * [Text Documents](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Document-View-for-Text-Documents)
+  * [Image Documents](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Document-View-for-Image-Documents)
 * Map View
   * Browsing the map
   * Base Maps
