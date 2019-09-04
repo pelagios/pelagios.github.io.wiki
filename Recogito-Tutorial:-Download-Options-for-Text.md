@@ -38,5 +38,5 @@ Recogito’s annotations can also be downloaded in three different lightweight l
 
 <br/>
 <li>OTHER:<ul>
-(This one is for Rainer!)</li></ul></li>
+(This one is for Rainer!)</ul></li></li>
 </ul>
