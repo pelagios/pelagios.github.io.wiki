@@ -1,1 +1,1 @@
-Only a subset of the [[download formats available for text documents]] are also available for images, namely: CSV, JSON-LD, RDF/Turtle, RDF/XML, GeoJSON and KML.
+Only a subset of the [download formats available for text documents](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Download-Options-for-Text) are also available for images, namely: CSV, JSON-LD, RDF/Turtle, RDF/XML, GeoJSON and KML.
