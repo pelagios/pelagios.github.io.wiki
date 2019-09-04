@@ -47,12 +47,8 @@ VISUALISING ANNOTATIONS
 * Map View
   * Browsing the map
   * Base Maps
-* Other Visualisation Options
-  * By Part
-  * By Status
-  * By Tag
-  * By Contributor
-
+  * Map Visualisation Options
+  
 DOWNLOAD OPTIONS
 * Download Formats available for text
 * Download Formats available for images
