@@ -44,7 +44,7 @@ VISUALISING ANNOTATIONS
 * [Document View](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Document-View)
   * [Text Documents](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Document-View-for-Text-Documents)
   * [Image Documents](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Document-View-for-Image-Documents)
-* Map View
+* [Map View](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Map-View)
   * [Browsing the map](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Browsing-the-Map)
   * [Base Maps](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Base-Maps)
   * [Map Visualisation Options](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Map-Visualisation-Options)
