@@ -1,0 +1,1 @@
+In this section you can see a list of all the edits that have been done on the document, and decide to bring the document back to a specific point of its “history”.
