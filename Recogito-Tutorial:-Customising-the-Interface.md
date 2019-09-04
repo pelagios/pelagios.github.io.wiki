@@ -9,4 +9,4 @@ When you log into Recogito, you will see an overview of all the documents you ha
 <img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial05.PNG" width="600"> 
 <p/>
 
-If you highlight the “Shared with me” area, you can find the documents that other users have shared with you, and you’ll be able to customise this space in the same way that we have just described. For more about sharing, see the  [“sharing and permissions”](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Sharing-and-Permissions) section.
+<img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial02D.png" align="left" width="300">If you highlight the “Shared with me” area, you can find the documents that other users have shared with you, and you’ll be able to customise this space in the same way that we have just described. For more about sharing, see the  [“sharing and permissions”](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Sharing-and-Permissions) section.
