@@ -1,0 +1,1 @@
+Only a subset of the [[download formats available for text documents]] are also available for images, namely: CSV, JSON-LD, RDF/Turtle, RDF/XML, GeoJSON and KML.
