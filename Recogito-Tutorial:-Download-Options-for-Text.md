@@ -22,7 +22,7 @@ Recogito’s annotations can also be downloaded in three different lightweight l
 
 <li>JSON-LD: based on the JSON format and very useful in programming environments</li>
 <li>RDF-TURTLE: is a compact RDF syntax where all the information is expressed via URLs</li>
-<li>RDF-XML: xml-based RDF syntax, based on the web annotation data model.</li>
+<li>RDF-XML: xml-based RDF syntax, based on the web annotation data model.</li></li>
 
 
 * PLACES
