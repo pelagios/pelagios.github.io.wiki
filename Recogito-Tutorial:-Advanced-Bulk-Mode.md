@@ -1,6 +1,6 @@
 If you want to have more control over how the annotations are re-applied, you can  use the bulk “expert” mode, which has  three options:
 <p align="center">
-  <img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial16.PNG" width="450">
+  <img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial16.PNG" align="right" width="450">
 </p>
 
 * Apply this annotation if:
