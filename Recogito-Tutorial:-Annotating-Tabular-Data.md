@@ -8,3 +8,6 @@ After you upload the table of data, select “Automatic matching” and then “
 * Use Gazetteer: you may want to constrain the gazetteers to those that are historically or geographically relevant to the specific document you are annotating. See [Annotation Preferences](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Annotation-Preferences).
 
 Recogito will then use one of its [NER algorithms](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-NER-algorithms) to match the place-names, but you will be able to check and modify each of them manually.
+<p align="center">
+  <img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial35.PNG" width="600">
+</p>
