@@ -9,5 +9,5 @@ After you upload the table of data, select “Automatic matching” and then “
 
 Recogito will then use one of its [NER algorithms](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-NER-algorithms) to match the place-names, but you will be able to check and modify each of them manually.
 <p align="center">
-  <img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial35.PNG" width="600">
+  <img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial35.PNG" width="540">
 </p>
