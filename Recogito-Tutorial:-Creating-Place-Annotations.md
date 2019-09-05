@@ -7,6 +7,10 @@ To annotate places is a two-step process. The first step is to highlight the wor
 After Recogito establishes a connection between the word(s) you have selected and a gazetteer, you have four options:
 1. The match is correct: In this case, Recogito has matched  the word “Rome” to a gazetteer record which places its location at  the centre of the Italian peninsula, and you are happy with the association. By clicking  the “confirm” button, you verify the annotation, that now  has an author (your username), and a time stamp. The word that you identified  in the text as a place will now be  in green highlight, showing that it is a place which has been successfully matched with a gazetteer record. Alternative colour codes available in Recogito will be discussed in the ["Document View"](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Document-View) section.
 
+<p align="left">
+  <img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial11A.png" height ="300">
+</p>
+
 2. The match is not correct, and you wish to change it: In this case, you click on the “change” button through which  you will access a larger map view and a list of alternative matches for your place. If you find a better match among those suggested, first click on it, then confirm the match. As before, your  verified annotation will now be in green highlight  (see 1). If none of these options seem  appropriate, you can try typing alternative  spellings of the place-name in the search field to get different results. For example the name “Roma” in Italian instead of the English “Rome”. 
 
 3. There is no match found: In this case, after you have exhausted all your options (under #2), and you still can’t seem to find the place you want from any of the gazetteer records in Recogito, you can click on the “flag this place” option. You will still be creating  a geo-annotation, but it won’t be attached to any gazetteer and (thus) won’t show on Recogito’s [Map view](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Map-View). It will appear in yellow highlight in  the text.
