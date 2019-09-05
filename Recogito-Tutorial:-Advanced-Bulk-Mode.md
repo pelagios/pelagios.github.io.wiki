@@ -1,6 +1,6 @@
 If you want to have more control over how the annotations are re-applied, you can  use the bulk “expert” mode, which has  three options:
 <p align="center">
-  <img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial16.PNG" align="right" width="450">
+  <img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial16.PNG" width="450">
 </p>
 
 * Apply this annotation if:
@@ -9,7 +9,7 @@ If you want to have more control over how the annotations are re-applied, you ca
   * Allow any string match: If, on the contrary, you want Recogito to be less strict in the re-application of the annotation (e.g.  you are looking for both the place-name and the related adjective), you can choose this other option. You can check your annotations manually and remove those that are incorrect at any time.
   * Annotation status: When you re-apply an annotation, you may be modifying existing annotations in your text that have either been created by a user and verified, or automatically generated and unverified (we will discuss [Automatic Annotations](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-NER-algorithms) further in another section). By default, Recogito doesn’t care about this distinction, and will apply the annotation to all occurrences of the word in the text. But, if it is relevant to your annotation process, you can limit Recogito to either verified or unverified existing annotations.
 
-* Apply this change to: If you are creating your annotations manually, or partly manually and partly automatically, there might be some occurrences of the same word that are already annotated and some that are not. <img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial16A.png" width="300">
+* Apply this change to: If you are creating your annotations manually, or partly manually and partly automatically, there might be some occurrences of the same word that are already annotated and some that are not. <img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial16A.png" align="right" width="300">
 By default, Recogito will re-apply the annotation to all occurrences. But in the advanced bulk mode you can decide, according to your annotation purposes, if you want to limit this function to include only:
   * Annotated matches: occurrences of the same word that have already been annotated
   * Unannotated matches: occurrences of the same word that have not been annotated yet.
