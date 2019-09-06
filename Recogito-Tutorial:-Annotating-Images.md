@@ -28,7 +28,7 @@ Additionally, Recogito offers two further  tools to specifically help you with  
 * Overlay colours: this tool enables you to change the colour of your annotation, to maximise contrast and visibility on your image of choice.
 
 <p align="center">
-  <img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial28.PNG"  height="220">
+  <img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial28.PNG"  height="300">
 </p>
 
 You can always use the move tool to rearrange the annotations on an image after you have created them.
