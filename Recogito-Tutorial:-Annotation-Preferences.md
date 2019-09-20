@@ -1,4 +1,4 @@
-<img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial53.png" align: "right" width="500"/>
+<img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial53.png" align="right" width="500"/>
 Annotation Preferences: if you are working with historical documents, you may want to constrain the gazetteers that Recogito will consider in the suggested place matches,  and consider only those that are relevant to your specific case. If you are annotating an ancient Greek text, for example, you most definitely will need the Pleiades Gazetteer, but you may want to disable the one dedicated to the South American continent, to reduce noise and misleading false matches. The gazetteers that are currently available in Recogito are:
 
 * [Pleiades](https://pleiades.stoa.org/): a collaborative, peer reviewed gazetteer of the ancient world with a focus on the Mediterranean area.
