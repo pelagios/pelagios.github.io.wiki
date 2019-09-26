@@ -37,9 +37,5 @@ Recogito’s annotations can also be downloaded in three different lightweight l
 
 [Relations](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Annotating-Relations) will be also downloaded in the TEI/XML document, wrapped by a <listRelation> tag that has a “passive” and “active” attribute to identify the two component, as well as the direction of the relation, and the attribute “name” which is the name that has been assigned to the relation during the annotation.</li></ul></li>
 
-<li>Other:  
-<ul>
-We keep adding new export formats to support a growing number of uses. Most recently, we have added support for: 
-<li><a href="https://en.wikipedia.org/wiki/Inside%E2%80%93outside%E2%80%93beginning_(tagging)">IOB</a>, a format which allows you to use tagged plaintext documents as input to train your own Named Entity machine learning models</li>
-<li>two tabular formats for exporting the relationship data: one basic format, listing the annoated phrases at the start and end of the arrow, as well as the tag of the relation; and one format compatible with the [Gephi](https://gephi.org/) network analysis and visualization tool.</li>
-</ul>
+<li>Other: we keep adding new export formats to support a growing number of uses. Most recently, we have added support for
+<a href="https://en.wikipedia.org/wiki/Inside%E2%80%93outside%E2%80%93beginning_(tagging)">IOB</a>, a format which allows you to use tagged plaintext documents as input to train your own Named Entity machine learning models</li>
