@@ -3,7 +3,7 @@ One of the benefits of using Recogito is the opportunity of downloading the anno
 <ul>
 <li>ANNOTATIONS:
   <ul>
-<li>CSV: It stands for “comma separated values” and it is a simple spreadsheet that can be read by software like Excel or Numbers It is a basic download options that makes the annotations readable by a number of external applications from QGIS to Open Refine. The information generated during the annotation process is organised in 13 columns:
+<li>CSV: It stands for “comma separated values” and is a simple spreadsheet format, compatible with software like Excel or Numbers, as well as with a number of other applications from QGIS to Open Refine. The information generated during the annotation process is organised in 13 columns:
 <ul><li>UUID: this is an automatically generated ID for each annotation. This implies that all annotations are citable in a non-ambiguous way.</li>
 <li>FILE: this field stores the name and extension of provenance file you have annotated, as it has been uploaded in Recogito. It is particularly useful in the case of multiple-file uploads.</li>
 <li>QUOTE TRANSCRIPTION: this field shows the actual word or words that have been highlighted and annotated in the text.</li>
