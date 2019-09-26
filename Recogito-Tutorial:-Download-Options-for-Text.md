@@ -37,7 +37,5 @@ Recogito’s annotations can also be downloaded in three different lightweight l
 
 [Relations](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Annotating-Relations) will be also downloaded in the TEI/XML document, wrapped by a <listRelation> tag that has a “passive” and “active” attribute to identify the two component, as well as the direction of the relation, and the attribute “name” which is the name that has been assigned to the relation during the annotation.</li></ul></li>
 
-<br/>
-<li>OTHER:<ul>
-(This one is for Rainer!)</ul></li></li>
-</ul>
+* Other
+  - Foo
