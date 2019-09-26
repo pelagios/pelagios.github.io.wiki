@@ -4,7 +4,7 @@ When you log into Recogito, you will see an overview of all the documents you ha
 <p/>
 
 <img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial03B.png" align="left" width="150">You can customise the interface in three ways:
-<img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial04B.png" align="right" width="150">(i) The default setting is a list, but you can change to an icon-based view  by clicking on the nine circles symbol. (ii) You can also customise how many of the document metadata fields show up  in the list by clicking on the three dots icon and selecting those you want. (iii) You can change the order of the fields by dragging them around. 
+<img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial04B.png" align="right" width="150">(i) The default setting is a list, but you can change to an icon-based view  by clicking on the grid symbol. (ii) You can also customise how many of the document metadata fields show up  in the list by clicking on the three dots icon and selecting those you want. (iii) You can change the order of the fields by dragging them around. 
 <p align="center">
 <img src="https://github.com/pelagios/pelagios.github.io/blob/master/TutorialImages/Tutorial05.PNG" width="500"> 
 <p/>
