@@ -37,5 +37,4 @@ Recogito’s annotations can also be downloaded in three different lightweight l
 
 [Relations](https://github.com/pelagios/pelagios.github.io/wiki/Recogito-Tutorial:-Annotating-Relations) will be also downloaded in the TEI/XML document, wrapped by a <listRelation> tag that has a “passive” and “active” attribute to identify the two component, as well as the direction of the relation, and the attribute “name” which is the name that has been assigned to the relation during the annotation.</li></ul></li>
 
-* Other
-  - Foo
+<li>Other: we keep adding new export formats to support a growing number of uses. Most recently, for example, we have added support for [IOB](https://en.wikipedia.org/wiki/Inside%E2%80%93outside%E2%80%93beginning_(tagging).</li>
