@@ -1,0 +1,1 @@
+The Recogito Tutorial was compiled by Valeria Vitale and Rainer Simon. Revision and editing by Elton Barker.
